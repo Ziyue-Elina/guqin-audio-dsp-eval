@@ -1,9 +1,9 @@
 # Guqin Audio DSP: Spectral Feature Extraction & Denoising Trade-off Evaluation
 
-[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![DSP](https://img.shields.io/badge/DSP-STFT%20%7C%20Wiener%20%7C%20Spectral%20Subtraction-1d3557)](#methodology)
-[![MIR](https://img.shields.io/badge/MIR-librosa%20%7C%20pYIN%20F0%20%7C%20MFCC-2a9d8f)](#acoustic--mir-analysis)
-[![Interactive App](https://img.shields.io/badge/Dashboard-Streamlit%20%2B%20Plotly-e76f51)](#interactive-streamlit-dashboard)
+![Python](https://img.shields.io/badge/Python-3.12-lightgrey?style=social)
+![DSP](https://img.shields.io/badge/DSP-STFT%20%7C%20Wiener%20%7C%20Spectral%20Subtraction-lightgrey?style=social)
+![MIR](https://img.shields.io/badge/MIR-librosa%20%7C%20pYIN%20F0%20%7C%20MFCC-lightgrey?style=social)
+![Dashboard](https://img.shields.io/badge/Dashboard-Streamlit%20%2B%20Plotly-lightgrey?style=social)
 
 Acoustic recordings of traditional Chinese plucked-string instruments such as the **Guqin** (seven-string zither) combine low-register fundamentals (~65–90 Hz), delicate decaying upper partials, and continuous pitch glides (*zouyin*). While standard single-channel denoising benchmarks optimize waveform-level Signal-to-Noise Ratio (SNR), they rarely measure how enhancement affects **musical timbre** and downstream **Music Information Retrieval (MIR)** pitch tracking.
 
