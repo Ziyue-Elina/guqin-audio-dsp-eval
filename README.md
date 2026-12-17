@@ -1,10 +1,5 @@
 # Guqin Audio DSP: Spectral Feature Extraction & Denoising Trade-off Evaluation
 
-![Python](https://img.shields.io/badge/Python-3.12-2563EB?style=for-the-badge&logo=python&logoColor=white&labelColor=1E293B)
-![DSP](https://img.shields.io/badge/DSP-STFT%20%7C%20Wiener%20%7C%20Spectral%20Subtraction-7C3AED?style=for-the-badge&labelColor=1E293B)
-![MIR](https://img.shields.io/badge/MIR-librosa%20%7C%20pYIN%20F0%20%7C%20MFCC-0D9488?style=for-the-badge&labelColor=1E293B)
-![Dashboard](https://img.shields.io/badge/Dashboard-Streamlit%20%2B%20Plotly-F43F5E?style=for-the-badge&labelColor=1E293B)
-
 Acoustic recordings of traditional Chinese plucked-string instruments such as the **Guqin** (seven-string zither) combine low-register fundamentals (~65–90 Hz), delicate decaying upper partials, and continuous pitch glides (*zouyin*). While standard single-channel denoising benchmarks optimize waveform-level Signal-to-Noise Ratio (SNR), they rarely measure how enhancement affects **musical timbre** and downstream **Music Information Retrieval (MIR)** pitch tracking.
 
 This repository provides a reproducible Python DSP evaluation toolkit built around an original solo Guqin recording. It implements two transparent Short-Time Fourier Transform (STFT) enhancement baselines in pure **NumPy / SciPy**—**Over-Subtraction Spectral Subtraction** and a **Decision-Directed Wiener Filter**—and quantifies the trade-off between objective noise suppression ($\Delta\text{SNR}$, Log-Spectral Distance) and musical fidelity (MFCC timbral similarity, spectral centroid shift, and `pYIN` F0 pitch-tracking accuracy within ±50 cents) across controlled noise profiles.
