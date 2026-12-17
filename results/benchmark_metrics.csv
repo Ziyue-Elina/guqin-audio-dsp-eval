@@ -1,0 +1,33 @@
+Noise_Type,Target_SNR_dB,Method,Input_SNR_dB,Output_SNR_dB,Delta_SNR_dB,LSD_dB,MFCC_Cosine_Sim,Centroid_Shift_Hz,F0_Retention_50c_Pct
+white,0,Noisy (Unprocessed),-0.0,-0.0,0.0,48.125,0.7526,4157.4,52.64
+white,0,"SpecSub (Mild, α=1.5)",-0.0,1.76,1.76,46.044,0.7242,4048.6,58.27
+white,0,"SpecSub (Aggressive, α=3.0)",-0.0,3.13,3.13,43.84,0.6689,3913.9,64.55
+white,0,Wiener Filter (DD),-0.0,3.63,3.63,43.184,0.6583,3838.9,69.0
+white,5,Noisy (Unprocessed),5.0,5.0,0.0,43.592,0.8287,3662.2,74.39
+white,5,"SpecSub (Mild, α=1.5)",5.0,6.68,1.68,41.55,0.8119,3498.6,84.11
+white,5,"SpecSub (Aggressive, α=3.0)",5.0,7.93,2.93,39.41,0.7785,3305.4,86.43
+white,5,Wiener Filter (DD),5.0,8.45,3.45,38.773,0.7712,3203.6,85.24
+white,10,Noisy (Unprocessed),10.0,10.0,0.0,39.125,0.8814,2999.9,87.49
+white,10,"SpecSub (Mild, α=1.5)",10.0,11.42,1.42,37.129,0.8716,2795.6,92.47
+white,10,"SpecSub (Aggressive, α=3.0)",10.0,12.4,2.4,35.065,0.8528,2567.1,95.14
+white,10,Wiener Filter (DD),10.0,13.04,3.04,34.45,0.8488,2452.8,94.9
+white,15,Noisy (Unprocessed),15.0,15.0,0.0,34.734,0.919,2253.6,98.28
+white,15,"SpecSub (Mild, α=1.5)",15.0,15.69,0.69,32.793,0.9138,2044.4,94.84
+white,15,"SpecSub (Aggressive, α=3.0)",15.0,16.08,1.08,30.82,0.9035,1822.3,95.97
+white,15,Wiener Filter (DD),15.0,17.05,2.05,30.233,0.901,1716.4,92.65
+pink_hum,0,Noisy (Unprocessed),-0.0,-0.0,0.0,39.527,0.9181,2113.8,33.97
+pink_hum,0,"SpecSub (Mild, α=1.5)",-0.0,1.46,1.46,37.464,0.9226,2038.4,48.13
+pink_hum,0,"SpecSub (Aggressive, α=3.0)",-0.0,2.45,2.45,35.32,0.9225,1948.0,69.24
+pink_hum,0,Wiener Filter (DD),-0.0,2.69,2.69,34.678,0.924,1894.7,69.41
+pink_hum,5,Noisy (Unprocessed),5.0,5.0,0.0,35.026,0.9445,1711.6,72.79
+pink_hum,5,"SpecSub (Mild, α=1.5)",5.0,6.37,1.37,33.019,0.9465,1603.1,80.68
+pink_hum,5,"SpecSub (Aggressive, α=3.0)",5.0,7.24,2.24,30.971,0.9446,1480.8,86.37
+pink_hum,5,Wiener Filter (DD),5.0,7.49,2.49,30.359,0.9447,1416.8,84.88
+pink_hum,10,Noisy (Unprocessed),10.0,10.0,0.0,30.619,0.9639,1258.3,86.9
+pink_hum,10,"SpecSub (Mild, α=1.5)",10.0,11.1,1.1,28.679,0.9646,1141.1,91.4
+pink_hum,10,"SpecSub (Aggressive, α=3.0)",10.0,11.7,1.7,26.751,0.9625,1016.9,91.7
+pink_hum,10,Wiener Filter (DD),10.0,12.05,2.05,26.177,0.9621,956.2,91.82
+pink_hum,15,Noisy (Unprocessed),15.0,15.0,0.0,26.328,0.9772,838.5,97.57
+pink_hum,15,"SpecSub (Mild, α=1.5)",15.0,15.37,0.37,24.476,0.9772,735.4,94.72
+pink_hum,15,"SpecSub (Aggressive, α=3.0)",15.0,15.47,0.47,22.702,0.9753,632.3,94.13
+pink_hum,15,Wiener Filter (DD),15.0,16.13,1.13,22.175,0.9748,585.5,92.59
